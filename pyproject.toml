@@ -1,0 +1,19 @@
+[project]
+name = "eleven"
+version = "0.1.0"
+description = "Generate speech audio files from text using ElevenLabs API"
+requires-python = ">=3.12"
+dependencies = [
+    "elevenlabs>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+eleven = "eleven:main"
